@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aplikasi Kontrakan</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <h1>Aplikasi Manajemen Kontrakan</h1>
+    </header>
+
+    <section class="form-section">
+        <h2>Tambah Penyewa</h2>
+
+        <form id="tenantForm">
+            <input type="text" id="nama" placeholder="Nama Penyewa" required />
+            <input type="text" id="kontrakan" placeholder="No. Kontrakan" required />
+            <input type="number" id="lama" placeholder="Lama Sewa (bulan)" required />
+
+            <p><b>Harga per bulan: Rp 650.000</b></p>
+
+            <button type="submit">Tambah Data</button>
+        </form>
+    </section>
+
+    <section class="table-section">
+        <h2>Daftar Penyewa</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama</th>
+                    <th>No Kontrakan</th>
+                    <th>Harga / Bulan</th>
+                    <th>Lama Sewa</th>
+                    <th>Total Harga</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="tenantList"></tbody>
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
